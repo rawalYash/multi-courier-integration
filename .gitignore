@@ -1,0 +1,8 @@
+node_modules/
+.env
+*.log
+coverage/
+.nyc_output/
+dist/
+.claude/settings.local.json
+.claude
